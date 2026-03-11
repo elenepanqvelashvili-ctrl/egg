@@ -1,0 +1,47 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin: 0;
+    background-color: hsl(30, 54%, 90%);
+
+}
+.dedadivi{
+   background-color: hsl(0, 0%, 100%);
+    margin: auto;
+}
+
+
+
+
+.foto{
+    width: 300px;
+    height: 130px;
+    border-radius: 5%;
+}
+.total{
+    background-color:  hsl(335, 12%, 80%);
+    border-radius: 5%;
+}
+.pre{
+    color: hsl(333, 39%, 48%);
+}
+.ing{
+    color:  hsl(14, 45%, 36%);
+};
+.instrr{
+    color:  hsl(14, 45%, 36%);
+}
+.nut{
+    color:  hsl(14, 45%, 36%);
+}
+.ricxvi{
+    color:  hsl(14, 45%, 36%);
+}
+.black{
+    color: black;
+}
+.brown{
+    color:  hsl(30, 10%, 34%);
+}
